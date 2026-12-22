@@ -60,7 +60,7 @@ Panel (a) shows the registers. Panels (b) and (c) give the gains and sign-error 
 
 Prepare the order qubit in $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$. Use the same preparation and intermediate isometry on both paths. Let $V$ denote these two operations together. Keep the final box output and all available memory in $R$.
 
-For Kraus indices $\mu,\nu$ attached to the two **labeled** boxes, let $L_{\mu\nu}$ and $L'_{\mu\nu}$ denote the corresponding path amplitudes before decoding. Their middle parts look like $K_\nu V_{\rm mid} K_\mu$ and $K_\mu V_{\rm mid} K_\nu$, with memory identities implicit. Measuring the order qubit in the $+,-$ basis gives
+For Kraus indices $\mu,\nu$ attached to the two **labeled** boxes, let $L_{\mu\nu}$ and $L_{\mu\nu}^{\prime}$ denote the corresponding path amplitudes before decoding. Their middle parts look like $K_\nu V_{\rm mid} K_\mu$ and $K_\mu V_{\rm mid} K_\nu$, with memory identities implicit. Measuring the order qubit in the $+,-$ basis gives
 
 $$
 L_{\mu\nu}^{\pm}=\frac{L_{\mu\nu}\pm L'_{\mu\nu}}2.
@@ -154,7 +154,7 @@ $$
 F_e-F_B\sim \frac{(1-2e)^2}{36e(1-e)}(1-v)^3 .
 $$
 
-The limit is nonuniform in $e$. Substituting $e=0$ in this formula is invalid. For $d\ge3$ the gain at fixed nonzero $e<1/2$ is quadratic in $1-v$ near one. At fixed interior $v$ the large-$d$ gain scales as $d^{-6}$ for that detector and as $d^{-4}$ with perfect readout.
+The limit is nonuniform in $e$. Substituting $e=0$ in this formula is invalid. For $d\ge3$ the gain at fixed nonzero $e<1/2$ is quadratic in $1-v$ near one. For fixed interior $v$ and large $d$, the gain scales as $d^{-6}$ for that detector and as $d^{-4}$ with perfect readout.
 
 ### Bit readout
 
