@@ -1,0 +1,20 @@
+# Local environments and IDE files
+.venv*/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.mplcache/
+.pytest_cache/
+# Local verification logs
+/build/
+*.log
+# Optional diagnostic plots
+/figures/phase_diagram.*
+/figures/fig[1-4]_*
+/figures/activation.*
